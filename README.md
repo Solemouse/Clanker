@@ -44,7 +44,7 @@ A **terminal-based single-file Python RPG** with character creation, turn-based 
 No external dependencies required. Ensure you have **Python 3** installed.
 
 1. Clone or download this repository.
-2. Navigate to the folder containing `text_rpg.py`.
+2. Navigate to the folder containing `Clanker.py`.
 
 ---
 
