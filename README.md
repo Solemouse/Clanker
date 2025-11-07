@@ -53,4 +53,4 @@ No external dependencies required. Ensure you have **Python 3** installed.
 Run the game from your terminal:
 
 ```bash
-python text_rpg.py
+python Clanker.py
